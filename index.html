@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TitanZone – Luxury in Motion</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+
+  <!-- Custom CSS -->
+  <style>
+    :root {
+      --gold: #d4af37;
+      --white-bg: #fdfdfd;
+      --soft-white: #ffffff;
+      --text-dark: #222;
+      --accent-hover: #e0c66d;
+    }
+
+    * {
+      transition: all 0.4s ease-in-out;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--white-bg);
+      color: var(--text-dark);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f4f1ee, #dcd7d0);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      backdrop-filter: blur(18px) saturate(180%);
+      background-color: rgba(255, 255, 255, 0.55);
+      border-bottom: 1.5px solid rgba(212, 175, 55, 0.15);
+      box-shadow: 0 6px 30px 0 rgba(100, 100, 100, 0.09);
+      transition: box-shadow 0.45s cubic-bezier(.4, 0, .2, 1);
+    }
+
+    .navbar:hover {
+      box-shadow: 0 12px 38px 0 rgba(140, 110, 10, 0.14);
+    }
+
+
+    .carousel-inner img {
+      height: 65vh;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .carousel-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.1));
+      z-index: 1;
+      border-radius: 15px;
+    }
+
+    .carousel-item img {
+      position: relative;
+      z-index: 0;
+    }
+
+    .hero-section {
+      padding: 100px 0;
+      text-align: center;
+      background-color: #f4f4f4;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      font-size: 1.3rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .btn-shop {
+      background: var(--gold);
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 50px;
+    }
+
+    .btn-shop:hover {
+      background: var(--accent-hover);
+      color: #fff;
+    }
+
+    .badge-box {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 15px;
+      background: #fff;
+      border: 1px solid #ddd;
+      color: #222;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .badge-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge-box i {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+      color: var(--gold);
+    }
+
+    footer {
+      background-color: #fafafa;
+      padding: 60px 0;
+      color: #555;
+      border-top: 1px solid #ddd;
+    }
+
+    .footer-site-logo,
+    .footer-brand {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .footer-link {
+      display: block;
+      color: #666;
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: var(--gold);
+      transform: translateX(5px);
+    }
+
+    .social-icons a {
+      font-size: 1.2rem;
+      color: var(--gold);
+    }
+
+    .social-icons a:hover {
+      color: #000;
+      transform: scale(1.2);
+    }
+
+    .hero-title {
+      background: linear-gradient(90deg, #d4af37 30%, #fff6b7 70%);
+      background-size: 200% 100%;
+      animation: shineText 2.5s linear infinite;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes shineText {
+      0% {
+        background-position: 0 0;
+      }
+
+      100% {
+        background-position: 100% 0;
+      }
+    }
+
+    .badge-box {
+      position: relative;
+      box-shadow: 0 5px 28px 0 rgba(202, 163, 53, 0.09);
+      animation: floatBadge 3.2s ease-in-out infinite alternate;
+      border: 1.7px solid #e5c65944;
+      background: rgba(255, 255, 255, 0.96);
+    }
+
+    @keyframes floatBadge {
+      0% {
+        transform: translateY(0);
+      }
+
+      100% {
+        transform: translateY(-8px);
+      }
+    }
+
+    .badge-box:hover {
+      box-shadow: 0 30px 60px 0 #e4c04e38;
+      border-color: #d4af37;
+      transform: scale(1.08) translateY(-10px);
+    }
+
+    .btn-shop {
+      background: linear-gradient(90deg, #d4af37, #fcec9f);
+      color: #1e2107;
+      font-weight: 600;
+      border-radius: 100px;
+      box-shadow: 0 6px 22px 0 rgba(212, 175, 55, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-shop::before {
+      content: '';
+      position: absolute;
+      left: -50%;
+      top: 0;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 100%);
+      transition: all 0.4s;
+    }
+
+    .btn-shop:hover::before {
+      width: 200%;
+      left: 100%;
+    }
+
+    .social-icons a {
+      transition: color 0.25s, transform 0.4s cubic-bezier(.42, 0, .19, 1.12);
+    }
+
+    .social-icons a:hover {
+      color: #b38f23;
+      transform: scale(1.21) rotate(-4deg);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <!-- Luxurious Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://img.icons8.com/ios-filled/30/000000/shop.png" alt="Logo" class="me-2" />
+        TitanZone
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navContent">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <br><br><br>
+  <div style="height: 30px;" data-aos="zoom-in" data-aos-delay="100"></div>
+  <!-- Carousel -->
+  <!-- Carousel -->
+  <!-- Carousel (No Opacity, No Filter, Clean Look) -->
+  <div id="carouselLuxury" class="carousel slide carousel-fade mb-5" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img
+          src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw3ea3b661/images/homepage/All_Banners/main_banner_Aug_sale_d.jpg"
+          class="d-block w-100 rounded-4" alt="Sale 1" style="height: 85vh; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw22cb055c/images/homepage/All_Banners/clocks_Julysale_2025_d.jpg"
+          class="d-block w-100 rounded-4" alt="Sale 2" style="height: 85vh; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw9d8f72b7/images/homepage/All_Banners/Raga_banner_Aug_sale_d.jpg"
+          class="d-block w-100 rounded-4" alt="Sale 3" style="height: 85vh; object-fit: cover;">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselLuxury" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselLuxury" data-bs-slide="next">
+      <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <h1 class="hero-title">Luxury That Ticks With You</h1>
+      <p class="hero-subtitle">Explore world-class craftsmanship with vibrant Titan collections</p>
+      <a href="shop.html" class="btn btn-shop">Start Exploring</a>
+    </div>
+  </section>
+
+  <!-- Badges -->
+  <section class="py-5" data-aos="fade-up">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="badge-box">
+            <i class="fas fa-shield-alt"></i>
+            <h5>100% Authentic Guarantee</h5>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="badge-box">
+            <i class="fas fa-shipping-fast"></i>
+            <h5>Fast & Free Delivery</h5>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="badge-box">
+            <i class="fas fa-sync-alt"></i>
+            <h5>Easy Returns Policy</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!-- Modern Luxury Footer -->
+  <footer class="luxury-footer py-5">
+    <div class="container">
+      <div class="row gy-4 justify-content-between align-items-start">
+
+        <div class="col-md-4">
+          <h3 class="footer-brand mb-3"><i class="fas fa-gem me-2"></i>TitanZone</h3>
+          <p class="text-muted">Crafted for elegance, powered by legacy. Discover your perfect watch with TitanZone.</p>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="footer-heading">Explore</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">Shop</a></li>
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="footer-heading">Support</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Returns</a></li>
+            <li><a href="#" class="footer-link">Terms</a></li>
+            <li><a href="#" class="footer-link">Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 text-md-end text-center">
+          <h6 class="footer-heading mb-3">Stay Connected</h6>
+          <div class="social-icons d-flex justify-content-md-end justify-content-center gap-3">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 1100,
+      easing: "ease-in-out"
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,561 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #2c3e50;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.7rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #6c63ff !important;
+}
+
+.hero-section {
+    background: linear-gradient(to right, #ffffff, #f6f6f6);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #777;
+}
+
+.btn-shop {
+    margin-top: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 10px 30px;
+    border-radius: 50px;
+    background: #2c3e50;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.btn-shop:hover {
+    background: #6c63ff;
+}
+
+.badges-section {
+    background: #ffffff;
+    padding: 40px 0;
+}
+
+.badge-box {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.badge-box:hover {
+    background: #f0f0f0;
+}
+
+.badge-box i {
+    font-size: 2rem;
+    color: #6c63ff;
+    margin-bottom: 10px;
+}
+
+.badge-box h5 {
+    font-size: 1rem;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+footer {
+    background: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #6c63ff !important;
+}
+
+.gallery-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+.gallery-heading::after {
+    content: '';
+    display: block;
+    margin: 10px auto;
+    width: 80px;
+    height: 4px;
+    background-color: #6c63ff;
+    border-radius: 2px;
+}
+
+.gallery-grid {
+    padding: 40px 0;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    transition: transform 0.4s ease;
+    border-radius: 12px;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+footer {
+    background-color: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #2c3e50;
+  }
+
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+    transition: 0.3s ease;
+  }
+
+  .nav-link:hover {
+    color: #6c63ff !important;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .section-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #6c63ff;
+    margin: 10px auto;
+    border-radius: 2px;
+  }
+
+  .card-category {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+  }
+
+  .card-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+
+  .card-category i {
+    font-size: 3rem;
+    color: #6c63ff;
+    margin-bottom: 20px;
+  }
+
+  .card-category h5 {
+    font-weight: 600;
+  }
+
+  .card-category p {
+    color: #666;
+    font-size: 0.95rem;
+  }
+
+  footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+  }
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+  }
+
+  .nav-link:hover {
+    color: #6c63ff !important;
+  }
+
+  .contact-header {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+  }
+
+  .contact-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .contact-header::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background-color: #6c63ff;
+    display: block;
+    margin: 10px auto;
+    border-radius: 3px;
+  }
+
+  .contact-form {
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .form-control,
+  .form-select {
+    border-radius: 12px;
+  }
+
+  .btn-submit {
+    background-color: #6c63ff;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+
+  .btn-submit:hover {
+    background-color: #504ac4;
+  }
+
+  .contact-info i {
+    font-size: 1.4rem;
+    color: #6c63ff;
+    margin-right: 10px;
+  }
+
+  .contact-info p {
+    margin-bottom: 10px;
+  }
+
+  footer {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+  }
+  
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+  }
+
+  .nav-link:hover {
+    color: #6c63ff !important;
+  }
+
+  .gallery-title {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+  }
+
+  .gallery-title h2 {
+    font-weight: 700;
+    font-size: 2.5rem;
+  }
+
+  .gallery-title::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background-color: #6c63ff;
+    display: block;
+    margin: 10px auto;
+    border-radius: 4px;
+  }
+
+  .gallery-img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .gallery-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  footer {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 40px;
+  }
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+  }
+
+  .nav-link:hover {
+    color: #6c63ff !important;
+  }
+
+  .about-header {
+    background-color: #f8f9fa;
+    padding: 80px 20px 40px;
+    text-align: center;
+  }
+
+  .about-header h1 {
+    font-weight: 700;
+    font-size: 3rem;
+  }
+
+  .about-section {
+    padding: 60px 0;
+  }
+
+  .about-section h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+  .about-section p {
+    font-size: 1.05rem;
+    color: #555;
+  }
+
+  .feature-box {
+    background-color: #f4f4f4;
+    padding: 30px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .feature-box i {
+    font-size: 2rem;
+    color: #6c63ff;
+    margin-bottom: 15px;
+  }
+
+  footer {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 40px;
+  }
+  .navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+  }
+
+  .nav-link {
+    color: #333 !important;
+    font-weight: 500;
+  }
+
+  .nav-link:hover {
+    color: #6c63ff !important;
+  }
+
+  .product-card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .product-card img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .product-details {
+    padding: 20px;
+  }
+
+  .product-details h5 {
+    font-weight: 600;
+  }
+
+  .product-details .price {
+    font-size: 1.1rem;
+    color: #6c63ff;
+    font-weight: bold;
+  }
+
+  .btn-buy {
+    background-color: #6c63ff;
+    color: white;
+    border-radius: 30px;
+    padding: 8px 20px;
+  }
+
+  .btn-buy:hover {
+    background-color: #5146d6;
+  }
+
+  footer {
+    margin-top: 50px;
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+  }
+  body {
+    font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; }
+  
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; }
+  
+  a {
+    -webkit-transition: .3s all ease;
+    -o-transition: .3s all ease;
+    transition: .3s all ease; }
+    a, a:hover {
+      text-decoration: none !important; }
+  
+  .content {
+    height: 70vh; }
+  
+  .footer-48201 {
+    padding: 7rem 0;
+    background-color: #000;
+    color: #777; }
+    .footer-48201 .footer-site-logo {
+      font-size: 1.5rem;
+      color: #fff; }
+    .footer-48201 .nav-links li {
+      margin-bottom: 10px; }
+      .footer-48201 .nav-links li a {
+        color: gray; }
+        .footer-48201 .nav-links li a:hover {
+          color: #fff; }
+    .footer-48201 .btn.btn-tertiary {
+      background-color: #e42c64;
+      color: #fff;
+      border-radius: 30px;
+      border: none;
+      padding: 10px 20px; }
+    .footer-48201 .social li {
+      display: inline-block; }
+      .footer-48201 .social li a {
+        color: gray;
+        padding: 7px; }
+        .footer-48201 .social li a:hover {
+          color: #fff; }
+    .footer-48201 .copyright {
+      border-top: 1px solid #404040; }
+      footer {
+        background-color: #fafafa;
+        padding: 60px 0;
+        color: #555;
+        border-top: 1px solid #ddd;
+      }
+  
+      .footer-site-logo, .footer-brand {
+        font-size: 2rem;
+        font-weight: 600;
+        color: var(--gold);
+      }
+  
+      .footer-link {
+        display: block;
+        color: #666;
+        margin-bottom: 0.6rem;
+        font-size: 0.95rem;
+        text-decoration: none;
+      }
+  
+      .footer-link:hover {
+        color: var(--gold);
+        transform: translateX(5px);
+      }
+  
+      .social-icons a {
+        font-size: 1.2rem;
+        color: var(--gold);
+      }
+  
+      .social-icons a:hover {
+        color: #000;
+        transform: scale(1.2);
+      }
